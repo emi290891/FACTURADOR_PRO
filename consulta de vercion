@@ -1,1 +1,6 @@
-
+{
+  "producto": "FacturadorPro",
+  "version": "1.0.0",
+  "url_instalador": "",
+  "notas": "Versión inicial"
+}
