@@ -1,6 +1,6 @@
 {
   "producto": "FacturadorPro",
-  "version": "1.0.4",
-  "url_instalador": "https://github.com/emi290891/FACTURADOR_PRO/releases/download/v1.0.4/FacturadorPro_Setup.exe",
-  "notas": "Versión inicial"
+  "version": "1.0.5",
+  "url_instalador": "https://github.com/emi290891/FACTURADOR_PRO/releases/download/v1.0.5/FacturadorPro_Setup.exe",
+  "notas": "mejoras generales y modificacion de las notas de credito"
 }
